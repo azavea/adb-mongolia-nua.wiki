@@ -68,3 +68,51 @@
       polygon-pattern-opacity: 0.4;
     }
 
+## Settlements
+### CSS
+    #settlements{
+      marker-fill-opacity: 0.9;
+      marker-line-color: #FFF;
+      marker-line-width: 1;
+      marker-line-opacity: 1;
+      marker-placement: point;
+      marker-type: ellipse;
+      marker-width: 6;
+      marker-fill: #000000;
+      marker-allow-overlap: true;
+    }
+
+    #settlements::labels {
+      text-name: [cty_name2];
+      text-face-name: 'Old Standard TT Italic';
+      text-size: 12;
+      text-label-position-tolerance: 0;
+      text-fill: #000;
+      text-halo-fill: #FFF;
+      text-halo-radius: 1.5;
+      text-dy: -4;
+      text-allow-overlap: true;
+      text-placement: point;
+      text-placement-type: simple;
+      text-placements: 'S';
+      [zoom > 6]{
+        text-size: 16;
+      }
+    }
+    
+    #settlements::labels [name2='Ulaanbaatar']{
+      text-name: [cty_name2];
+      text-face-name: 'Old Standard TT Italic';
+      text-size: 18;
+      text-label-position-tolerance: 0;
+      text-fill: #000;
+      text-halo-fill: #FFF;
+      text-halo-radius: 1.5;
+      text-dy: -6;
+      text-allow-overlap: true;
+      text-placement: point;
+      text-placement-type: dummy;
+      [zoom > 6]{
+         text-size: 20;
+      }
+    }
