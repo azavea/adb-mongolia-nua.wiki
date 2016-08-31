@@ -1,4 +1,5 @@
 # CartoCSS
+Templates for CSS used in cartographic elements.
 
 ## Aimags
 
