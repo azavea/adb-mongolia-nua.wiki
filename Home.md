@@ -47,11 +47,11 @@ Templates for CSS used in cartographic elements.
     	</li>
     	<li class="graph leg" style="border-radius: 0; border: none">
     	<div class="colors" style="padding-bottom: 0px">
-    	<div class="quartile" style="background-color:#fee5d9"></div>
-    	<div class="quartile" style="background-color:#fcae91"></div>
-    	<div class="quartile" style="background-color:#fb6a4a"></div>
-    	<div class="quartile" style="background-color:#de2d26"></div>
-    	<div class="quartile" style="background-color:#a50f15"></div>
+    	<div class="quartile" style="opacity: 1;background-color:#fee5d9"></div>
+    	<div class="quartile" style="opacity: 1;background-color:#fcae91"></div>
+    	<div class="quartile" style="opacity: 1;background-color:#fb6a4a"></div>
+    	<div class="quartile" style="opacity: 1;background-color:#de2d26"></div>
+    	<div class="quartile" style="opacity: 1;background-color:#a50f15"></div>
     	</div>
     	</li>
           <p style="margin-top: 3px; margin-bottom: 0px; font-family: Lato; font-size: small">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2,000&nbsp;&nbsp;&nbsp;&nbsp;2,500&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3,300
