@@ -117,3 +117,9 @@ Templates for CSS used in cartographic elements.
          text-size: 20;
       }
     }
+
+# Rounding numeric fields
+
+    UPDATE khoroos
+    SET pch1115 =
+    (SELECT ROUND(CAST(pch1115 as numeric),1))
