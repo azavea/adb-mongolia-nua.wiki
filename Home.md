@@ -118,6 +118,28 @@ Templates for CSS used in cartographic elements.
       }
     }
 
+## Khoroos
+
+### Infowindows
+
+    <div class="cartodb-popup v2 white v2">
+      <a href="#close" class="cartodb-popup-close-button close">x</a>
+      <div class="cartodb-popup-content-wrapper">
+      <h3 style="margin-left: -15px; margin-right: -15px;background:#1975ba;margin-top: -15px; padding: 10px;width:auto; margin-bottom:10px">Ulaanbaatar: {{eng}}</h3>
+        <div class="cartodb-popup-content" style="display: inline-block">
+          <p style="font-family:Lato; font-size:25px">{{pop_2015}}
+          <h4 style="font-family: Lato; color:black">Population, 2015</h4><br></div><div class="cartodb-popup-content" style="display: inline-block">
+           <p style="font-family:Lato; font-size:25px">{{pop_2011}}</p>      <h4 style="font-family: Lato; color:black">Population, 2011</h4><br></div>
+           <p style="font-family:Lato; font-size:25px">{{pch1115}}%</p>
+          <h4 style="font-family: Lato; color:black">Population Change, 2011-2015</h4><br>
+          <p style="font-family:Lato;">
+            <a href="/#!/data/{{soumcode}}">View Report</a>
+          </p>
+        </div>
+      </div>
+      <div class="cartodb-popup-tip-container"></div>
+    </div>
+
 # Rounding numeric fields
 
     UPDATE khoroos
